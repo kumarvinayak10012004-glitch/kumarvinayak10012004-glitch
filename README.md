@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050510,35:071B2E,70:160B30,100:050510&height=200&section=header&text=VINAYAK%20KUMAR&fontSize=48&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20DATA%20SCIENTIST%20%7C%20MACHINE%20LEARNING%20%7C%20AI&descSize=15&descColor=00FF99&descAlignY=65"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050510,20:10152B,50:17264A,80:241344,100:050510&height=240&section=header&text=VINAYAK%20KUMAR&fontSize=58&fontColor=00F5FF&fontAlignY=38&animation=fadeIn&desc=ASPIRING%20DATA%20SCIENTIST%20%7C%20AI%20%7C%20MACHINE%20LEARNING&descSize=15&descColor=FFFFFF&descAlignY=61"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=750&lines=%3E+WELCOME+TO+MY+DIGITAL+WORKSPACE;%3E+DATA+ANALYSIS+%7C+MACHINE+LEARNING;%3E+BUILDING+INTELLIGENT+PROJECTS;%3E+TURNING+DATA+INTO+INSIGHTS"/>
 
