@@ -1,72 +1,83 @@
 
 <div align="center">
 
-# ⚡ VINAYAK KUMAR
+<img src="https://github.com/kumarvinayak10012004-glitch.png" width="125" style="border-radius:50%;" />
 
-### `ASPIRING DATA SCIENTIST` • `ML ENTHUSIAST`
+# `VINAYAK KUMAR`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=550&lines=Data+Science+%7C+Machine+Learning;Building+Intelligent+Solutions;Turning+Data+Into+Insights" />
+### DATA SCIENCE  /  MACHINE LEARNING  /  ANALYTICS
 
-<a href="https://kumarvinayak10012004-glitch.github.io/vinayak-portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-00C9A7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/vinayak-kumar-561757377/">
-<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:kumarvinayak10012004@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=900&color=00FF66&center=true&vCenter=true&width=650&lines=%3E+Initializing+Data+Science+Profile...;%3E+Analyzing+Data+%7C+Building+ML+Models;%3E+Transforming+Ideas+Into+Intelligence;%3E+Always+Learning.+Always+Building." />
+
+[PORTFOLIO](https://kumarvinayak10012004-glitch.github.io/vinayak-portfolio/)  •
+[LINKEDIN](https://www.linkedin.com/in/vinayak-kumar-561757377/)  •
+[EMAIL](mailto:kumarvinayak10012004@gmail.com)
+
+<img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-00FF66?style=for-the-badge&labelColor=080808"/>
+<img src="https://img.shields.io/badge/FOCUS-DATA_SCIENCE-00FF66?style=for-the-badge&labelColor=080808"/>
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+### `01 // PROFESSIONAL PROFILE`
 
-🎓 Mathematics Graduate | 📊 Aspiring Data Scientist
+Mathematics graduate focused on **Data Science, Machine Learning and AI**. Interested in transforming raw data into meaningful insights and developing practical, data-driven solutions.
 
-Passionate about Data Science, Machine Learning and AI. I enjoy analysing data and building practical ML projects.
+- 🎓 B.Sc. (Hons.) Mathematics
+- 📊 Data Analysis & Predictive Modelling
+- 🤖 Machine Learning & Deep Learning Projects
+- 🌱 Currently developing skills in Python and SQL
+- 🎯 Career Focus: Data Analyst / Data Scientist
 
-🌱 Currently learning **Python & SQL** | 🚀 Exploring AI and Deep Learning.
+---
 
-## 🛠️ TECH STACK
+### `02 // TECHNICAL ARSENAL`
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,tensorflow,pytorch" />
-
+**PROGRAMMING & DATABASE**
 <br/>
+<img src="https://skillicons.dev/icons?i=python,mysql" />
 
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+**DATA SCIENCE & MACHINE LEARNING**
 
-</div>
+`Pandas` `NumPy` `Scikit-learn` `XGBoost`
 
-## 🚀 FEATURED PROJECTS
+**DEEP LEARNING**
 
-| Project | Highlights |
-|---|---|
+`TensorFlow` `Keras` `PyTorch` `EfficientNetB0`
+
+**TOOLS & VISUALIZATION**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<br/>
+`Advanced Excel` `Streamlit` `Matplotlib` `Seaborn`
+
+---
+
+### `03 // SELECTED PROJECTS`
+
+| PROJECT | TECHNICAL OVERVIEW |
+|:---|:---|
 | 🌿 [Plant Disease Detection](https://github.com/kumarvinayak10012004-glitch/plant-disease-detection) | EfficientNetB0 • 38 Classes • 95.86% Validation Accuracy |
-| 💰 [SmartPremium](https://github.com/kumarvinayak10012004-glitch/SmartPremium_backup) | Insurance Cost Prediction • XGBoost |
-| 🛍️ [Customer Conversion](https://github.com/kumarvinayak10012004-glitch/CustomerConversionAnalysis) | Clickstream Analysis • ML Models |
+| 💰 [SmartPremium](https://github.com/kumarvinayak10012004-glitch/SmartPremium_backup) | Insurance Premium Prediction • XGBoost |
+| 🛍️ [Customer Conversion Analysis](https://github.com/kumarvinayak10012004-glitch/CustomerConversionAnalysis) | Clickstream Analytics • Classification • Regression • Clustering |
 | 🧠 Mental Health Survey | Depression Prediction • PyTorch |
-| 🏏 Cricsheet Analysis | Cricket Data Analytics |
-| 🎓 Placement Eligibility App | Streamlit • SQL |
+| 🏏 Cricsheet Match Analysis | Cricket Ball-by-Ball Data Analytics |
+| 🎓 Placement Eligibility App | Streamlit • SQL • Faker |
 
-## 📊 GITHUB ANALYTICS
+---
+
+### `04 // GITHUB INTELLIGENCE`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kumarvinayak10012004-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kumarvinayak10012004-glitch&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=080808&title_color=00FF66&icon_color=00FF66"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarvinayak10012004-glitch&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarvinayak10012004-glitch&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=080808&title_color=00FF66"/>
 
 <br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=kumarvinayak10012004-glitch&theme=tokyonight&hide_border=true"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=kumarvinayak10012004-glitch&theme=chartreuse-dark&hide_border=true&background=080808&ring=00FF66&fire=00FF66&currStreakLabel=00FF66"/>
 
 </div>
 
@@ -74,8 +85,12 @@ Passionate about Data Science, Machine Learning and AI. I enjoy analysing data a
 
 <div align="center">
 
-### ⚡ LEARN • BUILD • ANALYZE • INNOVATE
+```text
+> MISSION: TURN DATA INTO INTELLIGENCE
+> MODE: CONTINUOUS LEARNING
+> NEXT OBJECTIVE: BUILD. ANALYZE. INNOVATE.
+```
 
-**Thanks for visiting my profile!** ⭐
+**VINAYAK KUMAR | DATA SCIENCE PORTFOLIO**
 
 </div>
