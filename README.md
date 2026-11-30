@@ -1,113 +1,72 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Vinayak Kumar
+# ⚡ VINAYAK KUMAR
 
-### 🚀 Aspiring Data Scientist | Machine Learning Enthusiast
+### `ASPIRING DATA SCIENTIST` • `ML ENTHUSIAST`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile;Exploring+Data+Science+%26+AI;Building+Machine+Learning+Projects;Turning+Data+into+Insights" />
-
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=550&lines=Data+Science+%7C+Machine+Learning;Building+Intelligent+Solutions;Turning+Data+Into+Insights" />
 
 <a href="https://kumarvinayak10012004-glitch.github.io/vinayak-portfolio/">
-  <img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-00C9A7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PORTFOLIO-00C9A7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/vinayak-kumar-561757377/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:kumarvinayak10012004@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 🧠 About Me
+## 👨‍💻 ABOUT ME
 
-- 🎓 B.Sc. (Hons.) Mathematics Graduate.
-- 📊 Interested in Data Science, Machine Learning and AI.
-- 🌱 Currently improving my Python and SQL skills.
-- 🔍 Interested in extracting meaningful insights from data.
-- 💻 Building practical projects using real-world datasets.
-- 🚀 Working towards becoming a professional Data Scientist.
+🎓 Mathematics Graduate | 📊 Aspiring Data Scientist
 
----
+Passionate about Data Science, Machine Learning and AI. I enjoy analysing data and building practical ML projects.
 
-## ⚡ Technical Skills
+🌱 Currently learning **Python & SQL** | 🚀 Exploring AI and Deep Learning.
 
-**Data Analysis**
+## 🛠️ TECH STACK
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,tensorflow,pytorch" />
+
 <br/>
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
 
-**Machine Learning & Deep Learning**
-
-`Scikit-learn` `TensorFlow` `Keras` `PyTorch` `XGBoost`
-
-**Data Tools**
-
-`Pandas` `NumPy` `Matplotlib` `Seaborn` `Excel` `Streamlit`
-
----
-
-## 🚀 Featured Projects
-
-### 🌿 Plant Disease Detection
-- Deep learning image classification using EfficientNetB0.
-- 38 plant disease classes.
-- Validation Accuracy: 95.86%.
-- TensorFlow, Keras and Streamlit.
-
-[View Project](https://github.com/kumarvinayak10012004-glitch/plant-disease-detection)
-
-### 💰 SmartPremium
-- Predicting insurance premium costs using Machine Learning.
-- Compared multiple regression algorithms.
-- XGBoost achieved the lowest RMSE among tested models.
-
-[View Project](https://github.com/kumarvinayak10012004-glitch/SmartPremium_backup)
-
-### 🛍️ Customer Conversion Analysis
-- Clickstream data analysis.
-- Classification, regression and customer segmentation.
-- Python, Pandas and Scikit-learn.
-
-[View Project](https://github.com/kumarvinayak10012004-glitch/CustomerConversionAnalysis)
-
-### 🧠 Mental Health Survey
-- Depression prediction using a PyTorch neural network.
-- Machine Learning and data analysis.
-
-### 🏏 Cricsheet Match Analysis
-- Cricket ball-by-ball data analysis.
-- Exploring match and player performance.
-
-### 🎓 Placement Eligibility App
-- Student placement eligibility application.
-- Streamlit, SQL and Faker.
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kumarvinayak10012004-glitch&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarvinayak10012004-glitch&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-
-<img src="https://streak-stats.demolab.com?user=kumarvinayak10012004-glitch&theme=tokyonight&hide_border=true" width="70%" />
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
 
 </div>
 
----
+## 🚀 FEATURED PROJECTS
 
-## 🌐 Connect With Me
+| Project | Highlights |
+|---|---|
+| 🌿 [Plant Disease Detection](https://github.com/kumarvinayak10012004-glitch/plant-disease-detection) | EfficientNetB0 • 38 Classes • 95.86% Validation Accuracy |
+| 💰 [SmartPremium](https://github.com/kumarvinayak10012004-glitch/SmartPremium_backup) | Insurance Cost Prediction • XGBoost |
+| 🛍️ [Customer Conversion](https://github.com/kumarvinayak10012004-glitch/CustomerConversionAnalysis) | Clickstream Analysis • ML Models |
+| 🧠 Mental Health Survey | Depression Prediction • PyTorch |
+| 🏏 Cricsheet Analysis | Cricket Data Analytics |
+| 🎓 Placement Eligibility App | Streamlit • SQL |
+
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/vinayak-kumar-561757377/">LinkedIn</a> •
-<a href="https://github.com/kumarvinayak10012004-glitch">GitHub</a> •
-<a href="https://kumarvinayak10012004-glitch.github.io/vinayak-portfolio/">Portfolio</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kumarvinayak10012004-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-📧 **kumarvinayak10012004@gmail.com**
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarvinayak10012004-glitch&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=kumarvinayak10012004-glitch&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -115,24 +74,8 @@
 
 <div align="center">
 
-### 💡 "Turning Data into Intelligence, One Project at a Time."
+### ⚡ LEARN • BUILD • ANALYZE • INNOVATE
 
-⭐ Thanks for visiting my GitHub profile!
+**Thanks for visiting my profile!** ⭐
 
 </div>
-
-
-<!--
-**kumarvinayak10012004-glitch/kumarvinayak10012004-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
