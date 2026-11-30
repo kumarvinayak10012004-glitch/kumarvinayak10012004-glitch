@@ -1,231 +1,167 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050510,20:10152B,50:17264A,80:241344,100:050510&height=240&section=header&text=VINAYAK%20KUMAR&fontSize=58&fontColor=00F5FF&fontAlignY=38&animation=fadeIn&desc=ASPIRING%20DATA%20SCIENTIST%20%7C%20AI%20%7C%20MACHINE%20LEARNING&descSize=15&descColor=FFFFFF&descAlignY=61"/>
+<!-- 3D FUTURISTIC HERO -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:071A2E,65:102A43,100:160B35&height=250&section=header&text=VINAYAK%20KUMAR&fontSize=58&fontColor=00F5FF&fontAlignY=38&animation=twinkling&desc=DATA%20SCIENTIST%20%7C%20AI%20%7C%20MACHINE%20LEARNING&descSize=16&descColor=FFFFFF&descAlignY=60"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=750&lines=%3E+WELCOME+TO+MY+DIGITAL+WORKSPACE;%3E+DATA+ANALYSIS+%7C+MACHINE+LEARNING;%3E+BUILDING+INTELLIGENT+PROJECTS;%3E+TURNING+DATA+INTO+INSIGHTS"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=600&color=00F5FF&center=true&vCenter=true&width=800&lines=%3E+INITIALIZING+DATA+SCIENCE+SYSTEM...;%3E+WELCOME+TO+MY+DIGITAL+UNIVERSE;%3E+EXPLORING+AI+%26+MACHINE+LEARNING;%3E+TRANSFORMING+DATA+INTO+INTELLIGENCE;%3E+BUILDING+PROJECTS+THAT+MATTER"/>
 
 <br/>
 
-<a href="https://kumarvinayak10012004-glitch.github.io/vinayak-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/></a>
-<a href="https://www.linkedin.com/in/vinayak-kumar-561757377/"><img src="https://img.shields.io/badge/LINKEDIN-7B2FFF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:kumarvinayak10012004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00FF99?style=for-the-badge&logo=gmail&logoColor=black"/></a>
-<a href="https://github.com/kumarvinayak10012004-glitch"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF88?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/ROLE-ASPIRING_DATA_SCIENTIST-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/MODE-LEARNING_&_BUILDING-BD00FF?style=for-the-badge&labelColor=050816"/>
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## 🖥️ `root@vinayak:~$ whoami`
 
-## 👨‍💻 ABOUT ME
+```python
+class VinayakKumar:
 
-**Mathematics Graduate | Aspiring Data Scientist**
+    def __init__(self):
+        self.name = "Vinayak Kumar"
+        self.role = "Aspiring Data Scientist"
+        self.education = "B.Sc. (Hons.) Mathematics"
+        self.location = "Delhi, India"
 
-Passionate about exploring data, discovering meaningful patterns and building machine learning solutions for real-world problems.
+    def interests(self):
+        return [
+            "Data Science",
+            "Machine Learning",
+            "Artificial Intelligence",
+            "Data Analytics",
+            "Deep Learning"
+        ]
 
-- 🎓 B.Sc. (Hons.) Mathematics
-- 📊 Data Analysis & Statistics
-- 🤖 Machine Learning & Deep Learning
-- 🐍 Currently learning Python
-- 🗄️ Currently learning SQL
-- 🚀 Building practical Data Science projects
+    def current_focus(self):
+        return "Building real-world data science projects"
 
-</td>
-<td width="42%" valign="top">
-
-## 🖥️ SYSTEM PROFILE
-
-```text
-USER       : VINAYAK KUMAR
-ROLE       : ASPIRING DATA SCIENTIST
-EDUCATION  : MATHEMATICS GRADUATE
-FOCUS      : MACHINE LEARNING
-AI TOOLS   : TENSORFLOW / PYTORCH
-ANALYTICS  : PANDAS / NUMPY
-DEPLOYMENT : STREAMLIT
-STATUS     : ALWAYS LEARNING
+    def motto(self):
+        return "Learn. Build. Analyze. Repeat."
 ```
 
-</td>
-</tr>
-</table>
-
 ---
 
-## ⚙️ TECHNICAL ARSENAL
+## ⚡ `SYSTEM CAPABILITIES`
 
 <div align="center">
 
-**PROGRAMMING & DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode"/>
-
-**DATA SCIENCE & MACHINE LEARNING**
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge"/>
-
-**DEEP LEARNING & DEPLOYMENT**
-
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+| TECHNOLOGY | SKILLS |
+|:---:|:---|
+| 🐍 Python | Learning & Project Development |
+| 📊 Excel | Advanced Excel |
+| 🗄️ SQL | Learning |
+| 🤖 Machine Learning | Model Building |
+| 🧠 Deep Learning | TensorFlow / Keras |
+| 🌐 Deployment | Streamlit |
+| 📈 Data Analysis | EDA & Visualization |
 
 </div>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 🚀 `PROJECTS.EXE` — Featured Work
 
 <div align="center">
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-<div align="center">
+<td width="50%" valign="top">
 
 ### 🌿 Plant Disease Detection
 
-<img src="https://img.shields.io/badge/DEEP_LEARNING-00C853?style=flat-square"/>
+<img src="https://img.shields.io/badge/DEEP_LEARNING-EfficientNetB0-00FF88?style=flat-square"/>
 
-**EfficientNetB0**
-
-</div>
-
-- 38 disease classes
+- 38 plant disease classes
+- EfficientNetB0 architecture
+- Transfer Learning & Fine-tuning
 - 95.86% validation accuracy
-- TensorFlow & Keras
-- Streamlit deployment
+- TensorFlow + Streamlit
 
-<div align="center">
+<a href="https://github.com/kumarvinayak10012004-glitch/plant-disease-detection">⚡ VIEW PROJECT →</a>
 
-<a href="https://github.com/kumarvinayak10012004-glitch/plant-disease-detection"><img src="https://img.shields.io/badge/VIEW_PROJECT-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
-
-</div>
 </td>
-<td width="33%" valign="top">
-
-<div align="center">
+<td width="50%" valign="top">
 
 ### 💰 SmartPremium
 
-<img src="https://img.shields.io/badge/MACHINE_LEARNING-7B2FFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/MACHINE_LEARNING-XGBoost-00F5FF?style=flat-square"/>
 
-**Insurance Prediction**
-
-</div>
-
-- Premium prediction
-- Regression models
-- XGBoost optimization
+- Insurance premium prediction
+- Regression model comparison
+- XGBoost model
+- Data preprocessing
 - Streamlit application
 
-<div align="center">
+<a href="https://github.com/kumarvinayak10012004-glitch/SmartPremium_backup">⚡ VIEW PROJECT →</a>
 
-<a href="https://github.com/kumarvinayak10012004-glitch/SmartPremium_backup"><img src="https://img.shields.io/badge/VIEW_PROJECT-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
-
-</div>
-</td>
-<td width="33%" valign="top">
-
-<div align="center">
-
-### 🛍️ Customer Conversion
-
-<img src="https://img.shields.io/badge/DATA_ANALYTICS-00BCD4?style=flat-square"/>
-
-**Clickstream Analysis**
-
-</div>
-
-- Customer behaviour
-- Classification & regression
-- K-Means clustering
-- Customer segmentation
-
-<div align="center">
-
-<a href="https://github.com/kumarvinayak10012004-glitch/CustomerConversionAnalysis"><img src="https://img.shields.io/badge/VIEW_PROJECT-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
-
-</div>
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
 
-<div align="center">
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 Customer Conversion Analysis
+
+<img src="https://img.shields.io/badge/DATA_SCIENCE-Classification- BD00FF?style=flat-square"/>
+
+- Clickstream data analysis
+- Classification models
+- Regression analysis
+- Customer segmentation
+- Streamlit application
+
+<a href="https://github.com/kumarvinayak10012004-glitch/CustomerConversionAnalysis">⚡ VIEW PROJECT →</a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 🧠 Mental Health Survey
 
-<img src="https://img.shields.io/badge/DEEP_LEARNING-7B2FFF?style=flat-square"/>
-
-**PyTorch MLP**
-
-</div>
+<img src="https://img.shields.io/badge/AI-PyTorch-FF4B6E?style=flat-square"/>
 
 - Depression prediction
-- Neural network
+- Machine Learning
+- Neural Network (MLP)
+- PyTorch
 - Data analysis
-- Predictive modelling
 
-<div align="center">
+<a href="https://github.com/kumarvinayak10012004-glitch/MENTAL-HEALTH-SURVEY">⚡ VIEW PROJECT →</a>
 
-<a href="https://github.com/kumarvinayak10012004-glitch/MENTAL-HEALTH-SURVEY"><img src="https://img.shields.io/badge/VIEW_PROJECT-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
-
-</div>
 </td>
-<td width="33%" valign="top">
+</tr>
 
-<div align="center">
+<tr>
+<td width="50%" valign="top">
 
-### 🏏 Cricsheet Analysis
+### 🏏 Cricsheet Match Analysis
 
-<img src="https://img.shields.io/badge/SPORTS_ANALYTICS-00C853?style=flat-square"/>
+<img src="https://img.shields.io/badge/DATA_ANALYTICS-1.7M_RECORDS-00F5FF?style=flat-square"/>
 
-**Cricket Data**
+- Ball-by-ball cricket analysis
+- 1,736,598 records
+- Data exploration
+- Statistical insights
 
-</div>
+<a href="https://github.com/kumarvinayak10012004-glitch">⚡ VIEW PROJECTS →</a>
 
-- 1.7M+ ball-by-ball records
-- Match analysis
-- Player performance
-- Python analytics
-
-<div align="center">
-
-<a href="https://github.com/kumarvinayak10012004-glitch"><img src="https://img.shields.io/badge/EXPLORE_GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
-
-</div>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<div align="center">
+### 🎓 Placement Eligibility App
 
-### 🎓 Placement Eligibility
+<img src="https://img.shields.io/badge/APP-STREAMLIT-00FF88?style=flat-square"/>
 
-<img src="https://img.shields.io/badge/WEB_APPLICATION-7B2FFF?style=flat-square"/>
-
-**Streamlit & SQL**
-
-</div>
-
-- Student eligibility
-- Faker data generation
+- Streamlit application
 - SQL integration
-- Interactive application
+- Faker data generation
+- Eligibility analysis
 
-<div align="center">
+<a href="https://github.com/kumarvinayak10012004-glitch">⚡ VIEW PROJECTS →</a>
 
-<a href="https://github.com/kumarvinayak10012004-glitch"><img src="https://img.shields.io/badge/EXPLORE_GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
-
-</div>
 </td>
 </tr>
 </table>
@@ -234,40 +170,59 @@ STATUS     : ALWAYS LEARNING
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## 🧬 `TECH STACK`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kumarvinayak10012004-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=00F5FF&icon_color=7B2FFF"/>
+<img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode,tensorflow,pytorch&theme=dark"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarvinayak10012004-glitch&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=00F5FF"/>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+
+</div>
+
+---
+
+## 📊 `GITHUB ANALYTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kumarvinayak10012004-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=00FF88&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarvinayak10012004-glitch&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF"/>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=kumarvinayak10012004-glitch&theme=tokyonight&hide_border=true&background=080B18&ring=00F5FF&fire=7B2FFF&currStreakLabel=00F5FF"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=kumarvinayak10012004-glitch&theme=tokyonight&hide_border=true&background=050816&ring=00F5FF&fire=00FF88&currStreakLabel=00F5FF"/>
 
 </div>
 
 ---
 
-## 🎯 CURRENT FOCUS
+## 🌐 `CONNECT TO MY NETWORK`
 
 <div align="center">
 
-`DATA ANALYSIS` • `PYTHON` • `SQL` • `MACHINE LEARNING` • `DEEP LEARNING`
+<a href="https://www.linkedin.com/in/vinayak-kumar-561757377/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-**LEARN • BUILD • IMPROVE • GROW**
+<a href="https://kumarvinayak10012004-glitch.github.io/vinayak-portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
 
-</div>
+<a href="mailto:kumarvinayak10012004@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
----
+<br/><br/>
 
-<div align="center">
+### `> THINK IN DATA. BUILD WITH INTELLIGENCE.`
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:7B2FFF,100:00FF99&height=120&section=footer"/>
-
-### `THINK • ANALYZE • BUILD • INNOVATE`
-
-**VINAYAK KUMAR | ASPIRING DATA SCIENTIST**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:160B35,50:071A2E,100:020617&height=120&section=footer"/>
 
 </div>
