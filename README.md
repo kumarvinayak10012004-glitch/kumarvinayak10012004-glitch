@@ -1,24 +1,16 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050510,30:071B2E,65:160B30,100:050510&height=210&section=header&text=VINAYAK%20KUMAR&fontSize=50&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20DATA%20SCIENTIST%20%7C%20MACHINE%20LEARNING%20%7C%20AI&descSize=15&descColor=00FF99&descAlignY=65"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050510,35:071B2E,70:160B30,100:050510&height=200&section=header&text=VINAYAK%20KUMAR&fontSize=48&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20DATA%20SCIENTIST%20%7C%20MACHINE%20LEARNING%20%7C%20AI&descSize=15&descColor=00FF99&descAlignY=65"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=750&lines=%3E+WELCOME+TO+MY+DIGITAL+WORKSPACE;%3E+DATA+ANALYSIS+%7C+MACHINE+LEARNING;%3E+BUILDING+INTELLIGENT+PROJECTS;%3E+TURNING+DATA+INTO+INSIGHTS" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=750&lines=%3E+WELCOME+TO+MY+DIGITAL+WORKSPACE;%3E+DATA+ANALYSIS+%7C+MACHINE+LEARNING;%3E+BUILDING+INTELLIGENT+PROJECTS;%3E+TURNING+DATA+INTO+INSIGHTS"/>
 
 <br/>
 
-<a href="https://kumarvinayak10012004-glitch.github.io/vinayak-portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
-</a>
-<a href="https://www.linkedin.com/in/vinayak-kumar-561757377/">
-<img src="https://img.shields.io/badge/LINKEDIN-7B2FFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:kumarvinayak10012004@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-00FF99?style=for-the-badge&logo=gmail&logoColor=black"/>
-</a>
-<a href="https://github.com/kumarvinayak10012004-glitch">
-<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://kumarvinayak10012004-glitch.github.io/vinayak-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/></a>
+<a href="https://www.linkedin.com/in/vinayak-kumar-561757377/"><img src="https://img.shields.io/badge/LINKEDIN-7B2FFF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:kumarvinayak10012004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00FF99?style=for-the-badge&logo=gmail&logoColor=black"/></a>
+<a href="https://github.com/kumarvinayak10012004-glitch"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
 
@@ -32,14 +24,14 @@
 
 **Mathematics Graduate | Aspiring Data Scientist**
 
-I am passionate about exploring data, discovering meaningful patterns and building machine learning solutions for real-world problems.
+Passionate about exploring data, discovering meaningful patterns and building machine learning solutions for real-world problems.
 
 - 🎓 B.Sc. (Hons.) Mathematics
-- 📊 Interested in Data Analysis & Statistics
-- 🤖 Exploring Machine Learning & Deep Learning
-- 🐍 Learning Python for Data Science
-- 🗄️ Learning SQL and database concepts
-- 🚀 Building practical end-to-end projects
+- 📊 Data Analysis & Statistics
+- 🤖 Machine Learning & Deep Learning
+- 🐍 Currently learning Python
+- 🗄️ Currently learning SQL
+- 🚀 Building practical Data Science projects
 
 </td>
 <td width="42%" valign="top">
@@ -50,14 +42,12 @@ I am passionate about exploring data, discovering meaningful patterns and buildi
 USER       : VINAYAK KUMAR
 ROLE       : ASPIRING DATA SCIENTIST
 EDUCATION  : MATHEMATICS GRADUATE
-INTEREST   : MACHINE LEARNING
+FOCUS      : MACHINE LEARNING
 AI TOOLS   : TENSORFLOW / PYTORCH
 ANALYTICS  : PANDAS / NUMPY
 DEPLOYMENT : STREAMLIT
 STATUS     : ALWAYS LEARNING
 ```
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5FF,100:7B2FFF&height=5"/>
 
 </td>
 </tr>
@@ -69,18 +59,18 @@ STATUS     : ALWAYS LEARNING
 
 <div align="center">
 
-### PROGRAMMING & DEVELOPMENT
+**PROGRAMMING & DEVELOPMENT**
 
 <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode"/>
 
-### DATA ANALYSIS & MACHINE LEARNING
+**DATA SCIENCE & MACHINE LEARNING**
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge"/>
 
-### DEEP LEARNING & DEPLOYMENT
+**DEEP LEARNING & DEPLOYMENT**
 
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
@@ -93,98 +83,154 @@ STATUS     : ALWAYS LEARNING
 
 ## 🚀 FEATURED PROJECTS
 
+<div align="center">
+
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+
+<div align="center">
 
 ### 🌿 Plant Disease Detection
 
-**EfficientNetB0 | Deep Learning**
+<img src="https://img.shields.io/badge/DEEP_LEARNING-00C853?style=flat-square"/>
 
-- 38 plant disease classes
+**EfficientNetB0**
+
+</div>
+
+- 38 disease classes
 - 95.86% validation accuracy
-- Transfer Learning
-- TensorFlow, Keras & Streamlit
+- TensorFlow & Keras
+- Streamlit deployment
 
-<a href="https://github.com/kumarvinayak10012004-glitch/plant-disease-detection"><b>VIEW PROJECT →</b></a>
+<div align="center">
 
+<a href="https://github.com/kumarvinayak10012004-glitch/plant-disease-detection"><img src="https://img.shields.io/badge/VIEW_PROJECT-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
+
+</div>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+
+<div align="center">
 
 ### 💰 SmartPremium
 
-**Insurance Premium Prediction | ML**
+<img src="https://img.shields.io/badge/MACHINE_LEARNING-7B2FFF?style=flat-square"/>
 
-- Insurance premium prediction
-- Multiple regression models
-- XGBoost model optimization
-- Streamlit prediction interface
+**Insurance Prediction**
 
-<a href="https://github.com/kumarvinayak10012004-glitch/SmartPremium_backup"><b>VIEW PROJECT →</b></a>
+</div>
 
+- Premium prediction
+- Regression models
+- XGBoost optimization
+- Streamlit application
+
+<div align="center">
+
+<a href="https://github.com/kumarvinayak10012004-glitch/SmartPremium_backup"><img src="https://img.shields.io/badge/VIEW_PROJECT-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
+
+</div>
+</td>
+<td width="33%" valign="top">
+
+<div align="center">
+
+### 🛍️ Customer Conversion
+
+<img src="https://img.shields.io/badge/DATA_ANALYTICS-00BCD4?style=flat-square"/>
+
+**Clickstream Analysis**
+
+</div>
+
+- Customer behaviour
+- Classification & regression
+- K-Means clustering
+- Customer segmentation
+
+<div align="center">
+
+<a href="https://github.com/kumarvinayak10012004-glitch/CustomerConversionAnalysis"><img src="https://img.shields.io/badge/VIEW_PROJECT-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
+
+</div>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🛍️ Customer Conversion Analysis
-
-**Clickstream | Data Analytics**
-
-- Customer behaviour analysis
-- Classification and regression
-- Customer segmentation
-- K-Means clustering
-
-<a href="https://github.com/kumarvinayak10012004-glitch/CustomerConversionAnalysis"><b>VIEW PROJECT →</b></a>
-
-</td>
-<td width="50%" valign="top">
+<div align="center">
 
 ### 🧠 Mental Health Survey
 
-**PyTorch | Deep Learning**
+<img src="https://img.shields.io/badge/DEEP_LEARNING-7B2FFF?style=flat-square"/>
+
+**PyTorch MLP**
+
+</div>
 
 - Depression prediction
-- Neural network modelling
-- Exploratory data analysis
-- Machine learning workflow
+- Neural network
+- Data analysis
+- Predictive modelling
 
-<a href="https://github.com/kumarvinayak10012004-glitch/Mental-Health-Survey"><b>VIEW PROJECT →</b></a>
+<div align="center">
 
+<a href="https://github.com/kumarvinayak10012004-glitch/MENTAL-HEALTH-SURVEY"><img src="https://img.shields.io/badge/VIEW_PROJECT-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
+
+</div>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🏏 Cricsheet Match Analysis
+<div align="center">
 
-**Python | Sports Analytics**
+### 🏏 Cricsheet Analysis
 
-- Cricket ball-by-ball analysis
-- 1.7M+ records explored
-- Match performance analysis
-- Data-driven insights
+<img src="https://img.shields.io/badge/SPORTS_ANALYTICS-00C853?style=flat-square"/>
 
-<a href="https://github.com/kumarvinayak10012004-glitch"><b>EXPLORE GITHUB →</b></a>
+**Cricket Data**
 
+</div>
+
+- 1.7M+ ball-by-ball records
+- Match analysis
+- Player performance
+- Python analytics
+
+<div align="center">
+
+<a href="https://github.com/kumarvinayak10012004-glitch"><img src="https://img.shields.io/badge/EXPLORE_GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
+
+</div>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🎓 Placement Eligibility App
+<div align="center">
 
-**Streamlit | SQL | Faker**
+### 🎓 Placement Eligibility
 
-- Student placement eligibility
-- Synthetic data generation
-- SQL database integration
+<img src="https://img.shields.io/badge/WEB_APPLICATION-7B2FFF?style=flat-square"/>
+
+**Streamlit & SQL**
+
+</div>
+
+- Student eligibility
+- Faker data generation
+- SQL integration
 - Interactive application
 
-<a href="https://github.com/kumarvinayak10012004-glitch"><b>EXPLORE GITHUB →</b></a>
+<div align="center">
 
+<a href="https://github.com/kumarvinayak10012004-glitch"><img src="https://img.shields.io/badge/EXPLORE_GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
+
+</div>
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
@@ -210,7 +256,7 @@ STATUS     : ALWAYS LEARNING
 
 `DATA ANALYSIS` • `PYTHON` • `SQL` • `MACHINE LEARNING` • `DEEP LEARNING`
 
-**Learning | Building | Improving | Growing**
+**LEARN • BUILD • IMPROVE • GROW**
 
 </div>
 
