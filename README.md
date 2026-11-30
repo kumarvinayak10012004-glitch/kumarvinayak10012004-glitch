@@ -1,20 +1,23 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050510,35:071B2E,70:160B30,100:050510&height=190&section=header&text=VINAYAK%20KUMAR&fontSize=48&fontColor=00F5FF&animation=fadeIn&fontAlignY=40&desc=DATA%20SCIENTIST%20%7C%20MACHINE%20LEARNING%20%7C%20AI&descSize=15&descColor=00FF99&descAlignY=67"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050510,30:071B2E,65:160B30,100:050510&height=210&section=header&text=VINAYAK%20KUMAR&fontSize=50&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20DATA%20SCIENTIST%20%7C%20MACHINE%20LEARNING%20%7C%20AI&descSize=15&descColor=00FF99&descAlignY=65"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=700&lines=%3E+INITIALIZING+DATA+SCIENCE+SYSTEM...;%3E+ANALYZING+DATA+%7C+BUILDING+ML+MODELS;%3E+EXPLORING+ARTIFICIAL+INTELLIGENCE;%3E+TURNING+DATA+INTO+INTELLIGENCE"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=750&lines=%3E+WELCOME+TO+MY+DIGITAL+WORKSPACE;%3E+DATA+ANALYSIS+%7C+MACHINE+LEARNING;%3E+BUILDING+INTELLIGENT+PROJECTS;%3E+TURNING+DATA+INTO+INSIGHTS" />
 
 <br/>
 
 <a href="https://kumarvinayak10012004-glitch.github.io/vinayak-portfolio/">
-<img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
 <a href="https://www.linkedin.com/in/vinayak-kumar-561757377/">
 <img src="https://img.shields.io/badge/LINKEDIN-7B2FFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:kumarvinayak10012004@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT-00FF99?style=for-the-badge&logo=gmail&logoColor=black"/>
+<img src="https://img.shields.io/badge/EMAIL-00FF99?style=for-the-badge&logo=gmail&logoColor=black"/>
+</a>
+<a href="https://github.com/kumarvinayak10012004-glitch">
+<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -29,13 +32,14 @@
 
 **Mathematics Graduate | Aspiring Data Scientist**
 
-I focus on applying analytical thinking, statistical concepts and machine learning techniques to solve practical problems.
+I am passionate about exploring data, discovering meaningful patterns and building machine learning solutions for real-world problems.
 
 - 🎓 B.Sc. (Hons.) Mathematics
-- 📊 Data Analysis & Predictive Modelling
-- 🤖 Machine Learning & Deep Learning
-- 🌱 Currently learning Python and SQL
-- 🚀 Building practical Data Science projects
+- 📊 Interested in Data Analysis & Statistics
+- 🤖 Exploring Machine Learning & Deep Learning
+- 🐍 Learning Python for Data Science
+- 🗄️ Learning SQL and database concepts
+- 🚀 Building practical end-to-end projects
 
 </td>
 <td width="42%" valign="top">
@@ -44,15 +48,16 @@ I focus on applying analytical thinking, statistical concepts and machine learni
 
 ```text
 USER       : VINAYAK KUMAR
-DOMAIN     : DATA SCIENCE
-FOCUS      : MACHINE LEARNING
-ANALYTICS  : DATA & STATISTICS
-AI STACK   : TENSORFLOW / PYTORCH
-TOOLS      : GIT / STREAMLIT
-MODE       : CONTINUOUS LEARNING
+ROLE       : ASPIRING DATA SCIENTIST
+EDUCATION  : MATHEMATICS GRADUATE
+INTEREST   : MACHINE LEARNING
+AI TOOLS   : TENSORFLOW / PYTORCH
+ANALYTICS  : PANDAS / NUMPY
+DEPLOYMENT : STREAMLIT
+STATUS     : ALWAYS LEARNING
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:071B2E,100:160B30&height=5&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5FF,100:7B2FFF&height=5"/>
 
 </td>
 </tr>
@@ -64,18 +69,18 @@ MODE       : CONTINUOUS LEARNING
 
 <div align="center">
 
-**PROGRAMMING & DEVELOPMENT**
+### PROGRAMMING & DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode"/>
 
-**DATA SCIENCE & MACHINE LEARNING**
+### DATA ANALYSIS & MACHINE LEARNING
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge"/>
 
-**DEEP LEARNING & DEPLOYMENT**
+### DEEP LEARNING & DEPLOYMENT
 
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
@@ -86,7 +91,7 @@ MODE       : CONTINUOUS LEARNING
 
 ---
 
-## 🚀 PROJECT SHOWCASE
+## 🚀 FEATURED PROJECTS
 
 <table>
 <tr>
@@ -98,22 +103,24 @@ MODE       : CONTINUOUS LEARNING
 
 - 38 plant disease classes
 - 95.86% validation accuracy
+- Transfer Learning
 - TensorFlow, Keras & Streamlit
 
-[<b>VIEW PROJECT →</b>](https://github.com/kumarvinayak10012004-glitch/plant-disease-detection)
+<a href="https://github.com/kumarvinayak10012004-glitch/plant-disease-detection"><b>VIEW PROJECT →</b></a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 💰 SmartPremium
 
-**Insurance Prediction | ML**
+**Insurance Premium Prediction | ML**
 
 - Insurance premium prediction
-- Regression model comparison
+- Multiple regression models
 - XGBoost model optimization
+- Streamlit prediction interface
 
-[<b>VIEW PROJECT →</b>](https://github.com/kumarvinayak10012004-glitch/SmartPremium_backup)
+<a href="https://github.com/kumarvinayak10012004-glitch/SmartPremium_backup"><b>VIEW PROJECT →</b></a>
 
 </td>
 </tr>
@@ -125,10 +132,11 @@ MODE       : CONTINUOUS LEARNING
 **Clickstream | Data Analytics**
 
 - Customer behaviour analysis
-- Classification & regression
-- Clustering and segmentation
+- Classification and regression
+- Customer segmentation
+- K-Means clustering
 
-[<b>VIEW PROJECT →</b>](https://github.com/kumarvinayak10012004-glitch/CustomerConversionAnalysis)
+<a href="https://github.com/kumarvinayak10012004-glitch/CustomerConversionAnalysis"><b>VIEW PROJECT →</b></a>
 
 </td>
 <td width="50%" valign="top">
@@ -139,7 +147,10 @@ MODE       : CONTINUOUS LEARNING
 
 - Depression prediction
 - Neural network modelling
-- Data analysis
+- Exploratory data analysis
+- Machine learning workflow
+
+<a href="https://github.com/kumarvinayak10012004-glitch/Mental-Health-Survey"><b>VIEW PROJECT →</b></a>
 
 </td>
 </tr>
@@ -150,18 +161,26 @@ MODE       : CONTINUOUS LEARNING
 
 **Python | Sports Analytics**
 
-- Cricket ball-by-ball data
-- Match and player performance analysis
+- Cricket ball-by-ball analysis
+- 1.7M+ records explored
+- Match performance analysis
+- Data-driven insights
+
+<a href="https://github.com/kumarvinayak10012004-glitch"><b>EXPLORE GITHUB →</b></a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎓 Placement Eligibility App
 
-**Streamlit | SQL**
+**Streamlit | SQL | Faker**
 
 - Student placement eligibility
-- Application development using Faker
+- Synthetic data generation
+- SQL database integration
+- Interactive application
+
+<a href="https://github.com/kumarvinayak10012004-glitch"><b>EXPLORE GITHUB →</b></a>
 
 </td>
 </tr>
@@ -185,12 +204,24 @@ MODE       : CONTINUOUS LEARNING
 
 ---
 
+## 🎯 CURRENT FOCUS
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:7B2FFF,100:00FF99&height=100&section=footer"/>
+`DATA ANALYSIS` • `PYTHON` • `SQL` • `MACHINE LEARNING` • `DEEP LEARNING`
 
-### `THINK  •  ANALYZE  •  BUILD  •  INNOVATE`
+**Learning | Building | Improving | Growing**
 
-**VINAYAK KUMAR | DATA SCIENCE & MACHINE LEARNING**
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:7B2FFF,100:00FF99&height=120&section=footer"/>
+
+### `THINK • ANALYZE • BUILD • INNOVATE`
+
+**VINAYAK KUMAR | ASPIRING DATA SCIENTIST**
 
 </div>
