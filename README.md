@@ -245,7 +245,7 @@ STATUS     : BUILDING & LEARNING
 
 <div align="center">
 
-<a href="https://github.com/kumarvinayak10012004-glitch"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
+<a href="https://github.com/kumarvinayak10012004-glitch/Placement-Eligibility-App"><img src="https://img.shields.io/badge/VIEW_PROJECT-00F5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
 
 </div>
 </td>
